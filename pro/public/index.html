@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Загрузка файлов</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Загрузить файл</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <div class="form-group">
+        <label for="filedata">Выберите файл</label>
+        <input type="file" id="filedata" name="filedata" required />
+      </div>
+      <input type="submit" value="Отправить" />
+    </form>
+    <p class="link"><a href="/files.html">Посмотреть загруженные файлы</a></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #fff7f9, #fde8f0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .container {
+    background: #ffffff;
+    padding: 40px 32px;
+    border-radius: 24px;
+    box-shadow: 0 10px 32px rgba(232, 94, 142, 0.12);
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .container:hover {
+    transform: translateY(-4px);
+  }
+  
+  h1 {
+    color: #e85e8e;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 28px;
+    letter-spacing: -0.5px;
+  }
+  
+  .form-group {
+    text-align: left;
+    margin-bottom: 28px;
+  }
+  
+  label {
+    display: block;
+    color: #b96fa8;
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-size: 16px;
+  }
+  
+  input[type="file"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px dashed #f3a7c8;
+    border-radius: 14px;
+    background-color: #fff9fc;
+    color: #e85e8e;
+    font-size: 15px;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+  
+  input[type="file"]:focus,
+  input[type="file"]:hover {
+    border-color: #e85e8e;
+    background-color: #fff0f5;
+  }
+  
+  input[type="submit"] {
+    background: linear-gradient(135deg, #f76fa5, #e85e8e);
+    color: white;
+    border: none;
+    padding: 13px 32px;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(232, 94, 142, 0.25);
+    transition: all 0.3s ease;
+  }
+  
+  input[type="submit"]:hover {
+    transform: scale(1.04);
+    box-shadow: 0 6px 18px rgba(232, 94, 142, 0.35);
+  }
+  
+  input[type="submit"]:active {
+    transform: scale(1);
+  }
+
+.file-list {
+  list-style: none;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.file-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #f0e6ed;
+  color: #5a5a5a;
+}
+
+.file-list li:last-child {
+  border-bottom: none;
+}
+
+.file-list a {
+  color: #e85e8e;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.file-list a:hover {
+  text-decoration: underline;
+}
+
+.file-size {
+  color: #b96fa8;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.link {
+  margin-top: 24px;
+  font-size: 15px;
+}
+
+.link a {
+  color: #e85e8e;
+  text-decoration: none;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
